@@ -1,0 +1,16 @@
+POST http://localhost:8080/tarefas
+Content-Type: application/json
+
+{
+    "titulo": "Estudar Spring Boot",
+    "descricao": "Minha primeira tarefa cadastrada pela API",
+    "concluida": false 
+}
+
+###
+
+DELETE http://localhost:8080/tarefas/1
+
+###
+
+GET http://localhost:8080/tarefas
